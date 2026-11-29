@@ -31,11 +31,3 @@ function build(){
 }
 if(document.readyState!='loading')build();else document.addEventListener('DOMContentLoaded',build);
 })();
-
-
-/* NOORI IMAN PWA SERVICE WORKER */
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function () {
-    navigator.serviceWorker.register('./service-worker.js', { scope: './' }).catch(function(){});
-  });
-}
