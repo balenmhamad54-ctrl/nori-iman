@@ -426,7 +426,7 @@
 
   /* ئەو لاپەڕانەی داکیان نییە: دوگمەیەکی بازنەیی دادەنێین */
   function fab() {
-    if (document.getElementById('ni-dock') || document.querySelector('.ni-taskbar') || document.querySelector('.nx-fab')) return;
+    if (document.getElementById('ni-dock') || document.querySelector('.nx-fab')) return;
     var b = document.createElement('button');
     b.className = 'nx-fab';
     b.type = 'button';
