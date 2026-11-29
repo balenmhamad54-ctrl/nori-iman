@@ -1,34 +1,24 @@
 {
   "id": "./",
-  "name": "نوری ئیمان",
-  "short_name": "نوری ئیمان",
-  "description": "ماڵپەڕی ئیسلامی نوری ئیمان",
-  "lang": "ckb",
-  "dir": "rtl",
+  "name": "نووری ئیمان",
+  "short_name": "نووری ئیمان",
+  "description": "ئەپی ئیسلامی نووری ئیمان",
   "start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
   "background_color": "#061d18",
   "theme_color": "#061d18",
   "icons": [
     {
       "src": "./icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "./icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     }
-  ],
-  "display_override": [
-    "fullscreen",
-    "standalone",
-    "minimal-ui"
-  ],
-  "prefer_related_applications": false
+  ]
 }
