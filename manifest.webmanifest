@@ -12,7 +12,7 @@
     "standalone",
     "minimal-ui"
   ],
-  "orientation": "any",
+"orientation": "portrait"
   "background_color": "#04201a",
   "theme_color": "#04201a",
   "categories": [
