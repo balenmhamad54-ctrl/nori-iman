@@ -1238,7 +1238,7 @@ h1{font-size:clamp(48px,6.5vw,82px);letter-spacing:-1.5px}
           <a class="tag" href="qiblanma.html"><span>◉</span> قیبلەنما</a>
           <a class="tag" href="nameMnal.html"><span>✿</span> ناوی مناڵی کوڕ و کچ</a>
           <a class="tag ni-wide" href="quiz.html"><span>▤</span> تاقیکردنەوەی ئیسلامییەکان</a>
-      
+        
         </div>
       </div>
     </div>
@@ -1718,7 +1718,58 @@ body{background:#090909;color:#f5f1e8}
 .navbar{min-height:104px;padding:18px 6%;background:#090909;border-bottom:1px solid rgba(226,190,105,.18)}
 .navbar .logo{font-size:clamp(23px,4vw,32px);color:#f7f5f0}
 .navbar .logo span{color:#f2c94c}
-.ni-datetime{display:none!important}
+
+/* Always show the live clock and both calendar dates on the homepage */
+.ni-datetime{
+  display:block!important;
+  position:relative;
+  width:min(92%,900px);
+  margin:22px auto 26px;
+  padding:22px clamp(14px,3vw,30px);
+  border:1px solid rgba(225,190,112,.42);
+  border-radius:25px;
+  background:
+    radial-gradient(circle at 50% 0%,rgba(226,190,105,.16),transparent 62%),
+    linear-gradient(145deg,#171511 0%,#0b0b0b 58%,#17130d 100%);
+  box-shadow:0 14px 42px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.07);
+  text-align:center;
+}
+.ni-date-label{color:#e9c979}
+.ni-clock{
+  color:#f1ce78;
+  font-size:clamp(43px,8vw,68px);
+  font-weight:800;
+  letter-spacing:2px;
+  line-height:1.35;
+  text-shadow:0 0 24px rgba(231,193,111,.24);
+}
+.ni-date-day{color:#fff3d4;margin:2px 0 17px}
+.ni-date-info{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:clamp(12px,4vw,34px);
+}
+.ni-date-item{
+  min-width:0;
+  padding:9px 13px;
+  border:1px solid rgba(225,190,112,.19);
+  border-radius:15px;
+  background:rgba(255,255,255,.025);
+}
+.ni-date-item strong{color:#f0cf83}
+.ni-date-footer{color:#c7b98f}
+@media(max-width:520px){
+  .ni-datetime{width:92%;margin:17px auto 21px;padding:17px 11px;border-radius:20px}
+  .ni-date-info{gap:8px}
+  .ni-date-item{flex:1 1 42%;padding:8px 6px;justify-content:center}
+  .ni-date-divider{display:none}
+  .ni-clock{font-size:clamp(39px,11vw,51px);letter-spacing:1px}
+  .ni-date-day{font-size:14px;margin-bottom:12px}
+  .ni-date-footer{margin-top:15px;font-size:10px}
+}
+
 .ni-home-hero{display:block;min-height:0;width:min(100% - 32px,900px);margin:0 auto 30px;padding:24px 22px 40px;text-align:center;border:1px solid rgba(220,184,103,.25);border-top:0;border-radius:0 0 28px 28px;background:radial-gradient(ellipse at 18% 72%,rgba(167,137,65,.16),transparent 45%),linear-gradient(145deg,#0b0b0b,#10100f 65%,#090909);box-shadow:inset 0 0 0 1px rgba(255,255,255,.025)}
 .ni-home-hero:before{inset:10px;border-radius:0 0 22px 22px;border-color:rgba(220,184,103,.13)}
 .ni-home-hero .hero-content{position:relative;z-index:1;max-width:760px;margin:auto}
